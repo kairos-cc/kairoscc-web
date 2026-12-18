@@ -69,7 +69,7 @@ I wanted the coach-at-the-whiteboard experience in my own garage. So I built it.
 
 [Rackside](/rackside/) is a training app for iPhone, Apple Watch and Apple TV. You tell it what equipment you own, pick a goal, and it decides the workout, the weights (rounded to plates you can actually load) and the rest timers. Your TV becomes the whiteboard. You walk in and start.
 
-It's coming soon to the App Store. If you want to follow along, it's [@racksideapp](https://www.instagram.com/racksideapp/) on Instagram.
+It's [free on the App Store](https://apps.apple.com/app/rackside-garage-gym-companion/id6835639482). If you want to follow along, it's [@racksideapp](https://www.instagram.com/racksideapp/) on Instagram.
 
 But you don't need an app to use any of this. Pick a time. Decide in advance. Lower the floor. Set up the space. Count the days.
 
